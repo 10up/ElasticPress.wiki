@@ -4,7 +4,7 @@ By default only 10 aggregation term buckets are returned for each aggregation, w
 
 If someone needs more than 10 aggregation term buckets in the Elasticsearch response, and they're manually running a WP_Query they can simply pass the `size` argument..
 
-```
+```php
 $my_query = new WP_Query( array(
 	's' => 'foo',
 	'aggs' => array(
@@ -20,7 +20,7 @@ $my_query = new WP_Query( array(
 
 However, if someone is just using the builtin query on their search.php page and they need more than 10 aggregation term buckets in the response; they'll need to tap into the ep_formatted_args filter like so:
 
-```
+```php
 function formatted_args( $formatted_args ) {
 
 	// Increase ES aggregation default of 10
