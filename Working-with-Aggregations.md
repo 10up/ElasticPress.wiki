@@ -1,8 +1,8 @@
 ## Aggregation Terms
 
-By default only 10 aggregation terms are returned for each aggregation, which could confuse someone who is using EP out of the box. Scroll down to the 'size' section here: http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/search-aggregations-bucket-terms-aggregation.html
+By default only 10 aggregation term buckets are returned for each aggregation, which could confuse someone who is using EP out of the box. Scroll down to the 'size' section here: http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/search-aggregations-bucket-terms-aggregation.html
 
-If someone needs more than 10 aggregation terms in the Es response, and they're manually running a WP_Query they can simply pass the `size` argument..
+If someone needs more than 10 aggregation term buckets in the Elasticsearch response, and they're manually running a WP_Query they can simply pass the `size` argument..
 
 ```
 $my_query = new WP_Query( array(
@@ -18,7 +18,7 @@ $my_query = new WP_Query( array(
 ) );
 ```
 
-However, if someone is just using the builtin query on their search.php page and they need more than 10 aggregation terms in the response they'll need to tap into the ep_formatted_args filter like so:
+However, if someone is just using the builtin query on their search.php page and they need more than 10 aggregation term buckets in the response; they'll need to tap into the ep_formatted_args filter like so:
 
 ```
 function formatted_args( $formatted_args ) {
