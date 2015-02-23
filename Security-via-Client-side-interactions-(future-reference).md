@@ -35,3 +35,5 @@ In order for autosuggest to work locally, we need to add a local proxy to our el
     include      /etc/nginx/nginx-wp-common.conf;
 }</pre>
 After you have saved, make sure to provision vagrant for the changes to take effect.
+
+https://gist.github.com/AaronHolbrook/3ffb0974fbf16f0d7cd0
