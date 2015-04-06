@@ -2,6 +2,7 @@ One of the strengths of ElasticSearch is being able to handle terms that have th
 
 Synonyms can be added to the analysis chain as a custom (ES) filter using a custom (WP) filter. Below is an example where we throw in a couple of terms for New York:
 
+```php
     /**
      * Custom mapping for ElasticPress
      *
@@ -45,6 +46,7 @@ Synonyms can be added to the analysis chain as a custom (ES) filter using a cust
         return $mapping;
     }
     add_filter( 'ep_config_mapping', 'elasticpress_config_mapping', 10, 1 );
+```
 
 In the above example, results containing _"NYC"_, _"New York"_ and _"New York City"_ will all be found regardless of which is typed. 
 
