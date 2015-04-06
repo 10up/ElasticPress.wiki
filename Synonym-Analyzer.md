@@ -1,4 +1,4 @@
-One of the strengths of ElasticSearch is being able to handle words that have the same meaning (synonyms). This is already done to some extent through word stemming (_carrying_, _carries_, _carrier_), but sometimes an installation needs more control. 
+One of the strengths of ElasticSearch is being able to handle terms that have the same meaning (synonyms). This is already done to some extent through word stemming (_carrying_, _carries_, _carrier_), but sometimes an installation needs more control. 
 
 Synonyms can be added to the analysis chain as a custom (ES) filter using a custom (WP) filter. Below is an example where we throw in a couple of terms for New York:
 
