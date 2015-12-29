@@ -1,4 +1,4 @@
-## Wighting Search Results
+## Weighting Search Results
 
 Search results can be 'weighted' according to one or more filters. For each match on the applied filters the _weight_ is added to the score calculation.
 
