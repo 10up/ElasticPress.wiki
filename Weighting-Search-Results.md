@@ -1,5 +1,3 @@
-## Weighting Search Results
-
 Search results can be 'weighted' according to one or more filters. For each match on the applied filters the _weight_ is added to the score calculation.
 
 A `score_mode` setting specifies how the computed scores are combined: options are multiply, sum, avg, first, max or min). The computed score is combined with the score of the query; the `boost_mode` setting determines how - options are multiply, replace, sum, avg, max or min.
