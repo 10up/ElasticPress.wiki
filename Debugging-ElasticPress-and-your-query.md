@@ -16,4 +16,4 @@ Before we dive into actual debugging, let's review the process at a high level s
 7. That's it
 
 # Breakpoints
-The first step is to find a decent place to begin examining what is happening under the hood so to speak. `ep_format_args` is a filter that exists right before the `format_args` function wraps up. This is a good place to begin checking to see what ElasticPress has done to create the query object that will get sent to Elasticsearch.
+The first step is to find a decent place to begin examining what is happening under the hood so to speak. `ep_formatted_args` is a filter that exists right before the `format_args` function wraps up. This is a good place to begin checking to see what ElasticPress has done to create the query object that will get sent to Elasticsearch.
