@@ -16,7 +16,7 @@ function set_es_search_args( $ep_formatted_args, $args = '' ) {
 	 * Add filter matches that will weight the results.
 	 *
 	 * Use any combination of filters here, any matched filter will adjust the weighted results
-	 * according to the scoring settings set below. This example psudeo code below matches a custom term with the current or a parent item.
+	 * according to the scoring settings set below. This example pseudo code below matches a custom term with the current or a parent item.
 	 */
 	$ep_formatted_args['query']['function_score']['functions'] = array(
 
