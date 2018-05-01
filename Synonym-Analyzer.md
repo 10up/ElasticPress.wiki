@@ -43,6 +43,9 @@ Synonyms can be added to the analysis chain as a custom (ES) filter using a cust
         // tell the analyzer to use our newly created filter
         $mapping['settings']['analysis']['analyzer']['default']['filter'][] = 'secret_client_synonym_filter';
 
+        // use analyzer for post_content                                                    
+        $mapping['mappings']['post']['properties']['post_content']['analyzer'] = 'standard';
+
         return $mapping;
     }
     add_filter( 'ep_config_mapping', 'elasticpress_config_mapping', 10, 1 );
