@@ -2,8 +2,8 @@ Since not all plugins execute their queries through a WP_Query object, there cou
 
 Plugins with compatibility issues (last updated 01/25/2019):
 
-* Woocommerce Product Filter
-* WOOF – Products Filter for WooCommerce
-* Product Filters for WooCommerce
-* Themify – WooCommerce Product Filter
-* Advanced Woo Search
+* Woocommerce Product Filter (makes use of $wpdb)
+* WOOF – Products Filter for WooCommerce (makes use of $wpdb)
+* Product Filters for WooCommerce (makes use of $wpdb)
+* Themify – WooCommerce Product Filter (makes use of $wpdb)
+* Advanced Woo Search (makes use of $wpdb)
