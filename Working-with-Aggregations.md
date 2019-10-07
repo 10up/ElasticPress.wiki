@@ -35,3 +35,27 @@ function formatted_args( $formatted_args ) {
 // Intercept the query args
 add_filter( 'ep_formatted_args', 'formatted_args', 10, 1 );
 ```
+
+## How to get fantastic-elasticsearch like aggregation on post_type ?
+
+People migrating from fantastic-elasticsearch plugin might miss the aggregation on post_type. Here's how to have it back:
+
+```
+/*
+ * Add aggregation bucket on post_type
+ */
+function add_posttype_aggregation($query) {
+
+        $aggs = $query->get('aggs');
+        $aggs['aggs']['post_type'] = [
+                'terms' => [
+                        'size' => 10000,
+                        'field' => 'post_type.raw',
+                ],
+        ];
+        $query->set( 'aggs', $aggs );
+}
+add_action( 'pre_get_posts', 'add_posttype_aggregation' , 20 /* after ES */ );
+```
+
+Just like other aggregations, you'll get the results in ``$GLOBALS['ep_facet_aggs']``.
