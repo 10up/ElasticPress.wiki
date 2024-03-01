@@ -1,1 +1,5 @@
-Critical Flows Edited. 
+| User Type | Flow Area                             | Flow Name                                                                     | Testing Instruction                                                                                                                                                                        | Status |
+|-----------|---------------------------------------|-------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|
+| Backend  | Installation  | Can activate the plugin without any error | [Refer](https://github.com/10up/simple-page-ordering/wiki/Testing-instructions-for-critical-flows#can-activate-the-plugin-without-any-error) | |
+| Backend  | reorder  | Page ordering | [Refer](https://github.com/10up/simple-page-ordering/wiki/Testing-instructions-for-critical-flows#page-order) | |
+| Backend  | Cross browsers  | Verify the Simple Page Ordering supported desktop browsers | [Refer](https://github.com/10up/simple-page-ordering/wiki/Testing-instructions-for-critical-flows#verify-the-simple-page-ordering-supported-desktop-browsers) | |
